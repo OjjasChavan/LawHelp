@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LawHelp</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <span style="font-size: 32px; color: rgb(255, 98, 0);">⚖</span> LawHelp
+    </div>
+    <div class="nav-links">
+        <a href="{{ url_for('login') }}">Login</a>
+        <a class="btn" href="{{ url_for('signup') }}">Get Started</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Legal Help When You Need It Most</h1>
+        <p>Understand legal notices, connect with expert lawyers, and get AI-powered legal guidance — all in one place.</p>
+        <a class="btn large-btn" href="/signup">Get Legal Help Now</a>
+    </div>
+</section>
+
+<section class="services">
+    <h2>How We Help You</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Legal Emergency Assistant</h3>
+            <p>Analyze legal notices instantly, detect case type, IPC sections, risk assessment and immediate guidance.</p>
+        </div>
+        <div class="card">
+            <h3>Hire a Lawyer</h3>
+            <p>Browse verified lawyers by specialization and city. Connect with experts who understand your case.</p>
+        </div>
+        <div class="card">
+            <h3>AI Legal Chatbot</h3>
+            <p>Ask legal questions 24/7. Get IPC explanations, complaint drafts, and legal guidance.</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

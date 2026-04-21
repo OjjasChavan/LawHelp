@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emergency Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/emergency.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>⚖ LawHelp</h2>
+        <p>Welcome, {{ user }}</p>
+
+        <ul>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li class="active"><a href="/emergency">Emergency Assistant</a></li>
+            <li><a href="/lawyer">Hire a Lawyer</a></li>
+            <li><a href="/ai-chat">AI Legal Chat</a></li>
+        </ul>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <h1>Emergency Assistant</h1>
+
+        <!-- FORM -->
+        <form method="POST" class="form-box">
+            <textarea name="case_text" placeholder="Describe your legal issue..." required></textarea>
+            <button type="submit">Analyze Case</button>
+        </form>
+
+        <!-- RESULT -->
+        {% if result %}
+        <div class="result-box">
+
+            <div class="result-card">
+                <h3>Case Type</h3>
+                <p>{{ result.case_type }}</p>
+            </div>
+
+            <div class="result-card">
+                <h3>IPC Sections</h3>
+                <ul>
+                    {% for section in result.ipc %}
+                        <li>{{ section }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <div class="result-card">
+                <h3>Risk Level</h3>
+                <p class="risk {{ result.risk|lower }}">{{ result.risk }}</p>
+            </div>
+
+        </div>
+        {% endif %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

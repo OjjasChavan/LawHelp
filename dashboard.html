@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - LawHelp</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <div class="sidebar">
+        <div class="logo">⚖ LawHelp</div>
+        <div class="welcome">Welcome, {{ user }}</div>
+
+        <ul class="menu">
+            <li class="active">Dashboard</li>
+            <li onclick="location.href='/emergency'">Emergency Assistant</li>
+            <li onclick="location.href='/lawyer'">Hire a Lawyer</li>
+            <li onclick="location.href='/ai-chat'">AI Legal Chat</li>
+        </ul>
+    </div>
+    
+    <div class="main-content">
+        <h1>Dashboard</h1>
+
+        <div class="cards">
+
+            <div class="card" onclick="location.href='/emergency'">
+                <div class="icon red">!</div>
+                <h3>Legal Emergency</h3>
+                <p>Analyze legal notice now</p>
+            </div>
+
+            <div class="card" onclick="location.href='/lawyer'">
+                <div class="icon yellow">👥</div>
+                <h3>Find a Lawyer</h3>
+                <p>Browse verified lawyers</p>
+            </div>
+
+            <div class="card" onclick="location.href='/ai-chat'">
+                <div class="icon chat">💬</div>
+                <h3>Ask AI Assistant</h3>
+                <p>Get instant legal guidance</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
